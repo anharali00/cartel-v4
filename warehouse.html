@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crumb Cartel | Distribution Floor</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-vault">
+<div class="bg-grid"></div>
+<main class="container">
+<header class="topbar">
+<div class="brand">
+<span class="brand-dot"></span>
+<span>CRUMB CARTEL // INTERNAL DISTRIBUTION FLOOR</span>
+</div>
+<div class="top-actions">
+<span id="rolePill" class="role-pill">ROLE: LOADING</span>
+<div class="timer-pill">
+<span class="timer-label">LOCKOUT</span>
+<span id="sessionTimer" class="timer-val">04:59</span>
+</div>
+<button id="logoutBtn" class="btn-ghost" type="button">Sign Out</button>
+</div>
+</header>
+<section class="hero-strip compact">
+<span class="pill-warn">REMEMBER-ME SESSION ACTIVE</span>
+<h1 id="welcomeHeading">Welcome to the Loading Bay</h1>
+<p id="welcomeSub" class="lead">Displaying standard courier routes. Floor Manager manifests are strictly hidden from trainees.</p>
+</section>
+<nav class="tab-bar" aria-label="Portal sections">
+<button class="tab-btn active" data-tab="courier" type="button">Standard Courier Feed</button>
+<button class="tab-btn" data-tab="policy" type="button">Union &amp; Memory Policy</button>
+<button id="managerTabBtn" class="tab-btn locked" data-tab="manager" type="button">Floor Manager Vault [LOCKED]</button>
+</nav>
+<section id="tab-courier" class="tab-panel active">
+<div class="card">
+<div class="card-head">
+<span class="eyebrow">PUBLIC COURIER SCHEDULE · LEVEL 1</span>
+<h2>Today's Routine Snack Runs</h2>
+</div>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>Run ID</th><th>Cargo</th><th>Quantity</th><th>Drop Zone</th><th>Driver Note</th></tr>
+</thead>
+<tbody id="courierRows"></tbody>
+</table>
+</div>
+</div>
+</section>
+<section id="tab-policy" class="tab-panel">
+<div class="split-grid equal">
+<article class="card">
+<div class="card-head">
+<span class="eyebrow">HR &amp; BROWSER UNION</span>
+<h2>Remember-Me Agreement</h2>
+</div>
+<ul class="bullet-list">
+<li>The browser's local memory is entitled to two tea breaks per session.</li>
+<li>Cookies are for biscuits and basic tracking; never eat them straight from DevTools.</li>
+<li>If a driver asks about <code>definitely_not_admin</code>, smile politely and walk away.</li>
+<li>Managers receive a special badge automatically whenever their browser remembers their promotion properly.</li>
+</ul>
+</article>
+<article class="card">
+<div class="card-head">
+<span class="eyebrow">IT MEMORANDUM #404</span>
+<h2>Note From Dave in IT</h2>
+</div>
+<p class="lead small">“Management refused to pay for a backend database again, so I split the Remember-Me check across browser storage and a cookie. Nobody in HND Cyber Security ever checks all three storage tabs at once. Right?”</p>
+<div class="console-mini" id="vaultConsole">[AUDIT] Session verified by client-side optimism.</div>
+</article>
+</div>
+</section>
+<section id="tab-manager" class="tab-panel">
+<div id="managerLocked" class="card lock-banner">
+<div class="eyebrow">ACCESS DENIED · INSUFFICIENT CRUMB CLEARANCE</div>
+<h2>Floor Manager Clearance Required</h2>
+<p class="lead small">Your browser currently remembers you as a standard courier. Only verified Floor Managers with an intact remembered-device seal can open the Midnight Contraband Ledger.</p>
+</div>
+<div id="managerUnlocked" class="card vault-unlocked hidden">
+<div class="card-head">
+<span class="eyebrow">FLOOR MANAGER CLEARANCE · LEVEL 9</span>
+<h2>Midnight Contraband Ledger</h2>
+</div>
+<p class="lead small">Confidential transfer manifest for high-priority snack shipments. Keep away from investigators.</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>Batch</th><th>Restricted Cargo</th><th>Origin</th><th>Handover Window</th><th>Encrypted Dispatch Code</th></tr>
+</thead>
+<tbody id="managerRows"></tbody>
+</table>
+</div>
+<div class="intel-box">
+<div class="eyebrow">DECODED HANDOVER BRIEF</div>
+<p id="managerIntel"></p>
+</div>
+</div>
+</section>
+<footer class="footer">Fictional Cybersecurity Classroom Lab · Investigate only this exercise site · Classify browser-controlled vs server-controlled state in your report.</footer>
+</main>
+<script src="nougat-shield.js"></script>
+<script src="dispatch-core.js"></script>
+</body>
+</html>

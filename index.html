@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crumb Cartel | Remember-Me Portal v4.0</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-login">
+<div class="bg-grid"></div>
+<div class="orb orb-a"></div>
+<div class="orb orb-b"></div>
+<main class="container">
+<header class="topbar">
+<div class="brand">
+<span class="brand-dot"></span>
+<span>CRUMB CARTEL // SNACK LOGISTICS DIVISION</span>
+</div>
+<div class="timer-pill">
+<span class="timer-label">SESSION LOCKOUT</span>
+<span id="sessionTimer" class="timer-val">04:59</span>
+</div>
+</header>
+<section class="hero-strip">
+<span class="pill-warn">DEFCON SNACK · EDITION 4.0</span>
+<h1>Local Crumbs Portal</h1>
+<p class="lead">Look, we got compromised three times. <em>Snackstorm</em> was a learning moment. <em>Crunch Time</em> was a misunderstanding. <em>Hard Candy</em> was taken wildly out of context. This time we installed a <strong>Biometric Nougat Scanner</strong> and <strong>Remember-Me Forever</strong>.</p>
+</section>
+<div class="split-grid">
+<section class="card login-card">
+<div class="card-head">
+<span class="eyebrow">EMPLOYEE GATEWAY · ULTRA SECURE</span>
+<h2>Staff Sign-In</h2>
+</div>
+<form id="loginForm" autocomplete="off">
+<label class="field-label" for="username">Cartel Handle</label>
+<input id="username" class="text-input" type="text" placeholder="e.g. caramel_courier" required>
+<label class="field-label" for="password">Shift Passphrase</label>
+<input id="password" class="text-input" type="password" placeholder="Enter shift passphrase" required>
+<label class="remember-box">
+<input id="rememberMe" type="checkbox" checked>
+<span>
+<strong>Remember Me Forever™</strong>
+<small>Managed by your browser and an underpaid union representative.</small>
+</span>
+</label>
+<button id="loginBtn" class="btn-primary" type="submit">Authenticate Employee</button>
+</form>
+<div id="loginFeedback" class="feedback" aria-live="polite"></div>
+<div class="sticky-note">
+<div class="sticky-title">TEMP STAFF MEMO (DO NOT SHOW INVESTIGATORS)</div>
+<p>New popcorn &amp; nacho drivers: use <code>trainee</code> / <code>nachos4life</code> until IT finishes buying a real server. Manager logins are strictly restricted to Floor Managers.</p>
+</div>
+</section>
+<aside class="stack">
+<section class="card scanner-card">
+<div class="card-head">
+<span class="eyebrow">PATENT-PENDING HARDWARE</span>
+<h2>Biometric Nougat Scanner</h2>
+</div>
+<div id="nougatPad" class="scanner-pad" role="button" tabindex="0" aria-label="Run biometric nougat scan">
+<div class="scan-laser"></div>
+<div class="nougat-core">
+<div class="ring ring-1"></div>
+<div class="ring ring-2"></div>
+<div class="ring ring-3"></div>
+<span class="pad-icon">NOUGAT ID</span>
+</div>
+</div>
+<div class="scan-readout">
+<span id="scanStatus">Click pad to verify caramel viscosity</span>
+<span id="scanScore" class="mono">IDLE</span>
+</div>
+<div class="progress-track"><span id="scanBar"></span></div>
+</section>
+<section class="card bulletin-card">
+<div class="card-head">
+<span class="eyebrow">SECURITY THEATRE LOG</span>
+<h2>Why We Are Unhackable Now</h2>
+</div>
+<ul class="bullet-list">
+<li>Added <strong>four</strong> extra CSS animations to intimidate intruders.</li>
+<li>Upgraded the countdown timer to look extremely urgent.</li>
+<li>Moved sensitive stuff out of plain sight and into browser memory.</li>
+<li>Officially warned the browser not to tell anyone who is an admin.</li>
+</ul>
+<div class="console-mini" id="bootConsole">[SYS] Loading Remember-Me Forever Engine...</div>
+</section>
+</aside>
+</div>
+<footer class="footer">Fictional Cybersecurity Classroom Lab · Investigate only this exercise site · No real snacks were smuggled.</footer>
+</main>
+<script src="nougat-shield.js"></script>
+<script src="dispatch-core.js"></script>
+</body>
+</html>
